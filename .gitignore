@@ -2,3 +2,7 @@
 *.jar
 output/
 __pycache__/
+result.txt
+*.crc
+*.txt
+output_local/
